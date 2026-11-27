@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+    <h1>Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Total Employees</h3>
+            <p id="employeeCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Today's Attendance</h3>
+            <p id="attendanceCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Open Tasks</h3>
+            <p id="taskCount">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Payments</h3>
+            <p id="paymentCount">0</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Recent Notifications</h2>
+
+        <ul id="notificationList"></ul>
+
+    </div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/dashboard.js"></script>
+
+<script type="module" src="js/guard.js"></script>
+</body>
+</html>
+

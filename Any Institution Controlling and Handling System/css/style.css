@@ -1,0 +1,289 @@
+
+:root {
+--bg: #0f172a;
+--panel: #111c33;
+--card: #16213e;
+--text: #e5e7eb;
+--muted: #94a3b8;
+--primary: #4f46e5;
+--danger: #ef4444;
+--border: rgba(255,255,255,0.08);
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: var(--bg);
+color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+width: 240px;
+height: 100vh;
+background: var(--panel);
+position: fixed;
+padding: 20px;
+}
+
+.sidebar h2 {
+color: white;
+margin-bottom: 30px;
+}
+
+.sidebar a {
+display: block;
+color: var(--muted);
+padding: 10px;
+text-decoration: none;
+border-radius: 8px;
+margin-bottom: 5px;
+}
+
+.sidebar a:hover {
+background: var(--card);
+color: white;
+}
+
+/* MAIN */
+.main-content {
+margin-left: 260px;
+padding: 25px;
+}
+
+/* CARDS */
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 15px;
+}
+
+.card {
+background: var(--card);
+padding: 20px;
+border-radius: 12px;
+border: 1px solid var(--border);
+}
+
+.card p {
+font-size: 24px;
+font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+background: var(--panel);
+padding: 20px;
+border-radius: 12px;
+margin-top: 20px;
+border: 1px solid var(--border);
+}
+
+/* INPUTS */
+input, select {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+background: var(--card);
+border: 1px solid var(--border);
+color: white;
+border-radius: 8px;
+}
+
+/* BUTTONS */
+button {
+background: var(--primary);
+color: white;
+padding: 10px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+button:hover {
+opacity: 0.85;
+}
+
+/* TABLE */
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 10px;
+border-bottom: 1px solid var(--border);
+color: var(--text);
+}
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 320px;
+    padding: 25px;
+    background: #16213e;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* FIX: prevent top content being hidden */
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+    padding-top: 60px;
+}
+
+/* FIX: clean page overflow */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+
+:root {
+--bg: #0f172a;
+--panel: #111c33;
+--card: #16213e;
+--text: #e5e7eb;
+--muted: #94a3b8;
+--primary: #4f46e5;
+--danger: #ef4444;
+--border: rgba(255,255,255,0.08);
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: var(--bg);
+color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+width: 240px;
+height: 100vh;
+background: var(--panel);
+position: fixed;
+padding: 20px;
+}
+
+.sidebar h2 {
+color: white;
+margin-bottom: 30px;
+}
+
+.sidebar a {
+display: block;
+color: var(--muted);
+padding: 10px;
+text-decoration: none;
+border-radius: 8px;
+margin-bottom: 5px;
+}
+
+.sidebar a:hover {
+background: var(--card);
+color: white;
+}
+
+/* MAIN */
+.main-content {
+margin-left: 260px;
+padding: 25px;
+}
+
+/* CARDS */
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+gap: 15px;
+}
+
+.card {
+background: var(--card);
+padding: 20px;
+border-radius: 12px;
+border: 1px solid var(--border);
+}
+
+.card p {
+font-size: 24px;
+font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+background: var(--panel);
+padding: 20px;
+border-radius: 12px;
+margin-top: 20px;
+border: 1px solid var(--border);
+}
+
+/* INPUTS */
+input, select {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+background: var(--card);
+border: 1px solid var(--border);
+color: white;
+border-radius: 8px;
+}
+
+/* BUTTONS */
+button {
+background: var(--primary);
+color: white;
+padding: 10px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+button:hover {
+opacity: 0.85;
+}
+
+/* TABLE */
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 10px;
+border-bottom: 1px solid var(--border);
+color: var(--text);
+}
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 320px;
+    padding: 25px;
+    background: #16213e;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* FIX: prevent top content being hidden */
+.main-content {
+    margin-left: 260px;
+    padding: 30px;
+    padding-top: 60px;
+}
+
+/* FIX: clean page overflow */
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}

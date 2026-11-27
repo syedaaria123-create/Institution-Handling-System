@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Employees</title>
+
+<link rel="stylesheet" href="css/styles.css">
+<style>
+
+body{
+    margin:0;
+    font-family:Segoe UI,sans-serif;
+    background:#f4f7fc;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100vh;
+    background:linear-gradient(180deg,#2563eb,#1e3a8a);
+    padding-top:20px;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+}
+
+.sidebar a,
+.sidebar button{
+    display:block;
+    width:85%;
+    margin:10px auto;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,.15);
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    cursor:pointer;
+}
+
+.main-content{
+    margin-left:270px;
+    padding:30px;
+}
+
+.section{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button[type="submit"]{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:8px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+</style>
+
+</head>
+<body>
+
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+    <h1>Employee Management</h1>
+
+    <div class="section">
+
+        <h2>Add Employee</h2>
+
+        <form id="employeeForm">
+
+            <input
+                type="text"
+                id="fullName"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+            >
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="Phone Number"
+            >
+
+            <input
+                type="text"
+                id="designation"
+                placeholder="Designation"
+            >
+
+            <button type="submit">
+                Save Employee
+            </button>
+
+        </form>
+
+    </div>
+
+    <br>
+
+    <div class="section">
+
+        <h2>Employee List</h2>
+
+        <table width="100%">
+
+            <thead>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Designation</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="employeeTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/employees.js"></script>
+
+<div id="editModal" style="display:none; position:fixed; top:20%; left:40%; background:white; padding:20px; box-shadow:0 0 10px gray;">
+
+
+<h3>Edit Employee</h3>
+
+<input type="text" id="editName" placeholder="Name">
+<input type="text" id="editEmail" placeholder="Email">
+<input type="text" id="editPhone" placeholder="Phone">
+<input type="text" id="editDesignation" placeholder="Designation">
+
+<button onclick="saveEdit()">Save</button>
+<button onclick="closeModal()">Close</button>
+
+
+</div>
+
+<script type="module" src="js/guard.js"></script>
+</body>
+</html>

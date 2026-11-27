@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Attendance</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+<div class="main-content">
+
+
+<h1>Attendance Management</h1>
+
+<div class="section">
+
+    <h2>Mark Attendance</h2>
+
+    <form id="attendanceForm">
+
+        <select id="employeeName" required>
+
+<option value="">
+Select Employee
+</option>
+
+</select>
+
+
+        <select id="attendanceStatus">
+
+            <option value="Present">
+                Present
+            </option>
+
+            <option value="Absent">
+                Absent
+            </option>
+
+            <option value="Leave">
+                Leave
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Save Attendance
+        </button>
+
+    </form>
+
+</div>
+
+<br>
+
+<div class="section">
+
+    <h2>Attendance Records</h2>
+
+    <table width="100%">
+
+        <thead>
+
+            <tr>
+                <th>Employee</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="attendanceTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/attendance.js"></script>
+<script type="module" src="js/guard.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Task Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+<h1>Task Management</h1>
+
+<div class="section">
+
+    <h2>Assign Task</h2>
+
+    <form id="taskForm">
+
+       <select id="employeeName" required>
+
+<option value="">
+Select Employee
+</option>
+
+</select>
+
+
+        <input
+            type="text"
+            id="taskTitle"
+            placeholder="Task Title"
+            required
+        >
+
+        <input
+            type="date"
+            id="dueDate"
+            required
+        >
+
+        <select id="taskStatus">
+
+            <option value="Pending">
+                Pending
+            </option>
+
+            <option value="In Progress">
+                In Progress
+            </option>
+
+            <option value="Completed">
+                Completed
+            </option>
+
+        </select>
+
+        <button type="submit">
+            Assign Task
+        </button>
+
+    </form>
+
+</div>
+
+<br>
+
+
+<div class="section">
+
+    <h2>Task List</h2>
+
+    <table width="100%">
+
+        <thead>
+
+            <tr>
+                <th>Employee</th>
+                <th>Task</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                 <th>Action</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="taskTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/tasks.js"></script>
+<script type="module" src="js/guard.js"></script>
+</body>
+</html>

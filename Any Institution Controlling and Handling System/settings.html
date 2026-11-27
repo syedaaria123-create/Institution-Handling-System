@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Settings</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="settings.html">Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+
+</div>
+
+<div class="main-content">
+
+
+<h1>Settings</h1>
+
+<div class="section">
+
+    <h2>Institute Profile</h2>
+
+    <form id="settingsForm">
+
+        <input
+            type="text"
+            id="instituteName"
+            placeholder="Institute Name"
+        >
+
+        <input
+            type="email"
+            id="adminEmail"
+            placeholder="Admin Email"
+        >
+
+        <input
+            type="text"
+            id="phone"
+            placeholder="Phone"
+        >
+
+        <button type="submit">
+            Save Settings
+        </button>
+
+    </form>
+
+</div>
+
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/settings.js"></script>
+<script type="module" src="js/guard.js"></script>
+</body>
+</html>

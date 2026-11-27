@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment Settings</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+<h1>Payment Settings</h1>
+
+<div class="section">
+
+<h2>Add Payment Provider</h2>
+
+<form id="providerForm">
+
+<input
+type="text"
+id="providerName"
+placeholder="Provider Name"
+required
+
+>
+
+<select id="providerType">
+
+<option value="Local">
+Local Payment Provider
+</option>
+
+<option value="International">
+International Payment Provider
+</option>
+
+</select>
+
+<input
+type="text"
+id="merchantId"
+placeholder="Merchant ID"
+
+>
+
+<input
+type="text"
+id="apiKey"
+placeholder="API Key"
+
+>
+
+<input
+type="text"
+id="secretKey"
+placeholder="Secret Key"
+
+>
+
+<button type="submit">
+Save Provider
+</button>
+
+</form>
+
+</div>
+
+<br>
+
+<div class="section">
+
+<h2>Connected Providers</h2>
+
+<table width="100%">
+
+<thead>
+
+<tr>
+<th>Provider</th>
+<th>Type</th>
+<th>Merchant ID</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="providerTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<div class="section">
+
+<h2>Owner Instructions</h2>
+
+<ol>
+
+<li>Create a merchant/business account with your chosen payment provider.</li>
+
+<li>Complete any verification required by the provider.</li>
+
+<li>Log in to the provider dashboard.</li>
+
+<li>Open Developer, API, Integration, or Settings.</li>
+
+<li>Copy your Merchant ID, API Key, and Secret Key.</li>
+
+<li>Return to this page.</li>
+
+<li>Add the provider information.</li>
+
+<li>Save the provider.</li>
+
+<li>Enable and test the provider before accepting live payments.</li>
+
+</ol>
+
+</div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/payment-settings.js"></script>
+
+<script type="module" src="js/guard.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#4f46e5,#06b6d4);
+padding:20px;
+}
+
+.signup-box{
+width:100%;
+max-width:420px;
+background:#fff;
+padding:35px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.signup-box h1{
+text-align:center;
+margin-bottom:10px;
+color:#333;
+}
+
+.signup-box p{
+text-align:center;
+margin-bottom:25px;
+color:#666;
+}
+
+input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:15px;
+}
+
+button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:15px;
+font-weight:bold;
+margin-bottom:10px;
+transition:.3s;
+}
+
+#adminSignup{
+background:#4f46e5;
+color:white;
+}
+
+#adminSignup:hover{
+background:#3730a3;
+}
+
+#employeeSignup{
+background:#06b6d4;
+color:white;
+}
+
+#employeeSignup:hover{
+background:#0891b2;
+}
+
+.back-link{
+display:block;
+text-align:center;
+margin-top:15px;
+text-decoration:none;
+color:#4f46e5;
+font-weight:bold;
+}
+
+#message{
+margin-top:15px;
+text-align:center;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="signup-box">
+
+<h1>Create Account</h1>
+
+<p>Institute Management System</p>
+
+<input
+type="text"
+id="fullName"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+required>
+
+<button id="adminSignup">
+Create Admin Account
+</button>
+
+<button id="employeeSignup">
+Create Employee Account
+</button>
+
+<p id="message"></p>
+
+<a class="back-link" href="index.html">
+← Back To Login
+</a>
+
+</div>
+
+<script type="module" src="js/signup.js"></script>
+
+</body>
+</html>
+

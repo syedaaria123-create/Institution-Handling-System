@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notifications</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a> <a href="employees.html">Employees</a> <a href="attendance.html">Attendance</a> <a href="tasks.html">Tasks</a> <a href="notifications.html">Notifications</a> <a href="payments.html">Payments</a> <a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+<h1>Notifications</h1>
+
+<div class="section">
+
+<h2>Create Notification</h2>
+
+<form id="notificationForm">
+
+<select id="targetEmployee">
+
+<option value="All Employees">
+All Employees
+</option>
+
+<option value="aa">
+aa
+</option>
+
+</select>
+
+<input
+type="text"
+id="notificationMessage"
+placeholder="Notification Message"
+required
+
+>
+
+<button type="submit">
+Send Notification
+</button>
+
+</form>
+
+</div>
+
+<br>
+
+<div class="section">
+
+<h2>Notification List</h2>
+
+<ul id="notificationList">
+
+</ul>
+
+</div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/notifications.js"></script>
+
+<script type="module" src="js/guard.js"></script>
+
+</body>
+</html>

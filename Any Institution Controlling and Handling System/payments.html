@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payments</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>AIMS</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="employees.html">Employees</a>
+<a href="attendance.html">Attendance</a>
+<a href="tasks.html">Tasks</a>
+<a href="notifications.html">Notifications</a>
+<a href="payments.html">Payments</a>
+<a href="payment-settings.html">Payment Settings</a>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+
+<div class="main-content">
+
+<h1>Payment Management</h1>
+
+<div class="section">
+
+<h2>Add Payment</h2>
+
+<form id="paymentForm">
+
+<select id="memberName" required>
+
+<option value="">
+Select Employee
+</option>
+
+</select>
+
+
+<input
+type="number"
+id="amount"
+placeholder="Amount"
+required
+
+>
+
+<select id="currency">
+
+<option value="USD">USD</option>
+<option value="EUR">EUR</option>
+<option value="GBP">GBP</option>
+<option value="CAD">CAD</option>
+<option value="AUD">AUD</option>
+<option value="JPY">JPY</option>
+<option value="INR">INR</option>
+<option value="BDT">BDT</option>
+<option value="PKR">PKR</option>
+<option value="SAR">SAR</option>
+
+</select>
+
+<select id="paymentType">
+
+<option value="Local Payment Method">
+Local Payment Method
+</option>
+
+<option value="International Payment Method">
+International Payment Method
+</option>
+
+<option value="Bank Transfer">
+Bank Transfer
+</option>
+
+<option value="Cash">
+Cash
+</option>
+
+</select>
+
+<input
+type="text"
+id="paymentProvider"
+placeholder="Provider Name (Optional)"
+
+>
+
+<select id="paymentStatus">
+
+<option value="Paid">
+Paid
+</option>
+
+<option value="Pending">
+Pending
+</option>
+
+</select>
+
+<button type="submit">
+Save Payment
+</button>
+
+</form>
+
+</div>
+
+<br>
+
+<div class="section">
+
+<h2>Payment Records</h2>
+
+<table width="100%">
+
+<thead>
+
+<tr>
+<th>Member</th>
+<th>Amount</th>
+<th>Currency</th>
+<th>Type</th>
+<th>Provider</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody id="paymentTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script type="module" src="js/firebase-config.js"></script>
+
+<script type="module" src="js/auth.js"></script>
+
+<script type="module" src="js/payments.js"></script>
+
+<script type="module" src="js/guard.js"></script>
+
+</body>
+</html>
